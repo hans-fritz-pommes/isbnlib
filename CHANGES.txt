@@ -92,3 +92,4 @@ v3.11.24, 2026-09-19 -- repaired openl, added api-key support to goom, added duc
 v3.11.25, 2026-09-13 -- updated ranges, github actions
 v3.11.26, 2026-11-13 -- updated ranges
 v3.11.27, 2026-12-22 -- updated ranges, repaired isbn_from_words, dropped python 3.10 support, added python 3.16 support
+v3.11.28, YYYY-MM-DD -- TENTATIVE

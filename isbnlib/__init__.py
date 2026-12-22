@@ -91,5 +91,5 @@ __all__ = (
     '__support__',
     '__version__',
 )
-__version__ = '3.11.27'
+__version__ = '3.11.28'
 __support__ = 'py311, py312, py313, py314, py315, py316, pypy, pypy3'

@@ -1,9 +1,7 @@
-**New Release 3.11.27**
+**New Release 3.11.28**
 
 ## What's Changed
-* added support for python 3.14, 3.15 and 3.16
-* dropped support for Python 3.10 (EOL)
-* repaired isbn_from_words function
+* nothing yet
 
 
-**Full Changelog**: https://github.com/hans-fritz-pommes/isbnlib/compare/v3.11.26...v3.11.27
+**Full Changelog**: https://github.com/hans-fritz-pommes/isbnlib/compare/v3.11.27...v3.11.28
