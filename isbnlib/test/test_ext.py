@@ -65,4 +65,4 @@ def test_cover():
     assert cover('9780000000000') == {}  # <-- invalid ISBN
     assert (len(repr(cover('9781408835029'))) > 50) == True
     assert (
-        (len(repr(cover('9789727576807'))) < 50) == True)  # <-- no image of any size
+        (len(repr(cover('9780517101186'))) < 50) == True)  # <-- no image of any size

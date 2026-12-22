@@ -12,8 +12,8 @@ LOGGER = logging.getLogger(__name__)
 
 @cache
 def doos(words):
-    """Use DuckDuckGo - HTML to get an ISBN from words from title and author's name.""" # Google is making too complex responses
-    service_url = 'https://html.duckduckgo.com/html?q=ISBN+'
+    """Use DuckDuckGo to get an ISBN from words from title and author's name.""" # Google is making too complex responses
+    service_url = 'https://duckduckgo.com/lite?q=ISBN+'
     search_url = service_url + quote(words.replace(' ', '+'))
 
     user_agent = 'Mozilla/5.0' # w3m too old
@@ -24,9 +24,10 @@ def doos(words):
         appheaders={
             'Content-Type': 'text/plain; charset="UTF-8"',
             'Content-Transfer-Encoding': 'Quoted-Printable',
-            'Sec-Fetch-Mode': 'navigate', # to avoid CAPTCHAs, see #24
+            'Sec-Fetch-Mode': 'navigate', # to avoid CAPTCHAs, see #48
         },
     )
+
     isbns = get_isbnlike(content)
     isbn = ''
     possible_isbns_to_return={}
